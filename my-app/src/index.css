@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@tailwind utilities;
+@font-face {
+  font-family: "Paperozi";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-7Bold.woff2")
+    format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+html {
+  margin: 0 auto;
+}
+body {
+  display: flex;
+  justify-content: center;
+  background-color: white;
+  font-family: "Paperozi";
+  width: 2000px;
+  height: 100vh;
+  margin: 0 auto;
+  margin-top: 200px;
+}
